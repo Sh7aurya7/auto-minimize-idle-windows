@@ -1,0 +1,12 @@
+{
+  "idle_minutes": 15,
+  "check_interval_seconds": 10,
+  "ignore_maximized": false,
+  "ignore_always_on_top": true,
+  "excluded_processes": [
+    "explorer.exe",
+    "taskmgr.exe",
+    "applicationframehost.exe"
+  ],
+  "excluded_title_keywords": []
+}
